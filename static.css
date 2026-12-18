@@ -1,0 +1,10 @@
+/* Project links remain usable without scripts. */
+.theme-button, .layout, .email button, .form-controls, .case header button,
+.zoom-controls, .compare input, .compare .divider, .compare-help, .gesture canvas {display:none}
+dialog:target {
+  display:block;
+  position:static;
+  max-height:none;
+  margin:4rem auto;
+  border:1px solid var(--line);
+}

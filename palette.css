@@ -1,0 +1,38 @@
+:root {
+  color-scheme:light;
+  --surface:#f9f8f5;
+  --type:#19191a;
+  --secondary:#535357;
+  --line:#d9d7d3;
+  --control:#adaaa8;
+  --wash:#eae8e4;
+  --accent:#e52235;
+  --action:#c6182a;
+  --on-action:white;
+  --shadow:#5d211a26;
+}
+:root[data-theme=dark] {
+  color-scheme:dark;
+  --surface:#111215;
+  --type:#f6f4ef;
+  --secondary:#c1c1c7;
+  --line:#35363c;
+  --control:#66676e;
+  --wash:#27282e;
+  --accent:#ff4255;
+  --action:#ff6675;
+  --on-action:#151517;
+  --shadow:#000b;
+}
+:root[data-theme=dark] .moon, :root:not([data-theme=dark]) .sun {display:none}
+[data-theme-toggle] svg {transition:transform .55s cubic-bezier(.2,.8,.3,1)}
+[data-theme-toggle]:hover svg {transform:rotate(28deg)}
+::selection {color:white;background:#b01526}
+@media(prefers-reduced-motion:no-preference) {
+  body,dialog,.photo-page .tools,.photo-atlas,.archive-header,footer {
+    transition:background-color .3s, color .25s, border-color .3s;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  [data-theme-toggle] svg {transition:none}
+}

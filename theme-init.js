@@ -1,7 +1,7 @@
-// Run before styles to keep the saved theme from flashing on navigation.
+// Resolve the palette before the first paint, even when storage is blocked.
 (() => {
-  let theme;
-  try { theme = localStorage.getItem('sv-theme'); } catch {}
-  document.documentElement.dataset.theme = theme === 'light' || theme === 'dark'
-    ? theme : 'dark';
+  let saved;
+  try { saved = localStorage.getItem('sv-theme'); } catch {}
+  const system = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  document.documentElement.dataset.theme = ['light', 'dark'].includes(saved) ? saved : system;
 })();

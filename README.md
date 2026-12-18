@@ -2,7 +2,25 @@
 
 Static GitHub Pages portfolio. No package installation, build process, backend, or API keys are required.
 
-## Current motion edition — 17 November 2026
+## Portfolio
+
+The homepage presents three software projects, education, experience and contact details. It uses locally hosted Instrument Sans and Three.js. Serve the repository root with `python3 -m http.server 8000 --bind 127.0.0.1` and visit [the local preview](http://127.0.0.1:8000/). Deploy the repository root with GitHub Pages.
+
+- `index.html` contains all project descriptions and profile links. Project URLs end in `#motionstudio`, `#photomosaic` and `#collections`.
+- `portfolio.css` and `portfolio.js` control the layout, contact controls and project dialogs. `static.css` keeps the case studies readable when scripting is disabled.
+- `sculpture.js` renders the interactive forms. The trefoil image is the fallback for browsers without WebGL. `gesture-study.js` draws the MotionStudio cover.
+- Edit [the LaTeX résumé](_source/resume.tex) in Overleaf or run `tectonic _source/resume.tex`. Save the result as `assets/Sriakshay-Vaitla-Resume.pdf` and verify it fits one page. The layout follows [Jake's Resume](https://www.overleaf.com/latex/templates/jakes-resume/syzfjbzwjncs). The license is included in the source.
+- The typography animations in `lettering.js` use the locally hosted GSAP and SplitText scripts. Reduced motion keeps the text static.
+- The social sharing image is `assets/portfolio-preview.jpg`. Update it when changing the headline or artwork.
+- Both pages share `palette.css`, `theme-init.js` and `theme.js`. The system setting applies until a visitor chooses a theme. Photography controls and typography are styled in `photography/archive-header.css`.
+
+Run `python3 tests/check_static_site.py` and `node --test tests/*.test.*` to check links, syntax, security policy and supporting modules. For browser checks, try the three direct project URLs, keyboard navigation, the mosaic slider and zoom, grid and list views, both gallery themes, and reduced motion.
+
+## Earlier designs
+
+The following historical notes describe files retained from previous versions. Refer to the two HTML entry points for the current dependencies.
+
+### Motion edition — 17 November 2026
 
 The current presentation combines the approved sand/terracotta/cobalt and teal/cream/orange palettes with the restored procedural background, curved project reel, branching screenshot viewer, scroll-driven images, separating lens and infinite photographic atlas. The sections below also describe retained modules from earlier iterations; `tile-field.js` is retained source, not the current homepage project presentation.
 
