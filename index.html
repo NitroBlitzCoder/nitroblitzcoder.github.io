@@ -12,26 +12,32 @@
   <meta property="og:url" content="https://nitroblitzcoder.github.io/">
   <meta property="og:title" content="Sriakshay Vaitla — Software Developer">
   <meta property="og:description" content="Gesture-based drawing, computational photography, and Blender tools. Explore the projects, code, and engineering behind them.">
-  <meta property="og:image" content="https://nitroblitzcoder.github.io/assets/portfolio-preview.jpg">
+  <meta property="og:image" content="https://nitroblitzcoder.github.io/assets/exhibition.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Sriakshay Vaitla, software developer. A sculpture made from a red ribbon of folded fins.">
+  <meta property="og:image:alt" content="Sriakshay Vaitla, software developer. A photographic print of the Taj Mahal hanging in a darkroom.">
   <meta name="twitter:card" content="summary_large_image">
   <title>Sriakshay Vaitla — Software Developer</title>
   <link rel="icon" href="assets/sv.svg" type="image/svg+xml">
   <link rel="preload" href="assets/InstrumentSans.ttf" as="font" type="font/ttf" crossorigin>
   <script src="theme-init.js?v=18"></script>
   <link rel="stylesheet" href="palette.css">
-  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="portfolio.css?v=exhibition-1">
   <script src="theme.js?v=18" defer></script>
-  <script src="vendor/gsap/gsap.min.js" defer></script>
-  <script src="vendor/gsap/SplitText.min.js" defer></script>
-  <script src="lettering.js" defer></script>
+  <link rel="preload" as="image" href="assets/room-dark.webp">
   <noscript><link rel="stylesheet" href="static.css"></noscript>
-  <script type="module" src="portfolio.js"></script>
+  <script type="module" src="portfolio.js?v=exhibition-1"></script>
 </head>
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="clamp" viewBox="0 0 60 76">
+      <defs><linearGradient id="clip-metal"><stop stop-color="#1c0f0b"/><stop offset=".43" stop-color="#50342a"/><stop offset="1" stop-color="#170b09"/></linearGradient></defs>
+      <rect x="4" y="42" width="52" height="25" rx="2" fill="url(#clip-metal)"/>
+      <path d="M4 42h52M4 65h52" stroke="#a5664d"/>
+      <rect x="3" y="63" width="54" height="7" rx="2" fill="url(#clip-metal)"/><path d="M4 65h52" stroke="#d8a07f"/>
+      <path id="bow" d="M13 63C11 42 25 38 21 19C17-2 43-2 39 19C35 38 49 42 47 63" fill="none" stroke="#200e08" stroke-width="6"/>
+      <path d="M13 63C11 42 25 38 21 19C17-2 43-2 39 19C35 38 49 42 47 63" fill="none" stroke="#c79b82" stroke-width="2"/>
+    </symbol>
     <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
     <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
     <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.36-3.91-1.36-.52-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.7.08-.7 1.17.09 1.79 1.21 1.79 1.21 1.03 1.78 2.72 1.27 3.38.98.1-.75.4-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.49.11-3.08 0 0 .98-.32 3.19 1.18a11 11 0 0 1 5.81 0c2.22-1.5 3.19-1.18 3.19-1.18.63 1.59.23 2.78.11 3.08a4.5 4.5 0 0 1 1.2 3.12c0 4.46-2.72 5.44-5.3 5.73.41.36.79 1.07.79 2.15v3.14c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
@@ -40,61 +46,109 @@
     <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/></symbol>
   </svg>
   <a class="skip" href="#work">Skip to work</a>
-  <header class="container masthead">
-    <a class="monogram" href="#top" aria-label="Sriakshay Vaitla, home">sv<span>.</span></a>
-    <nav aria-label="Main">
+  <main>
+    <section class="runway" aria-label="Project exhibition">
+      <div class="room" role="region" aria-roledescription="carousel" aria-label="Selected projects">
+        <div class="daylight"></div>
+        <header class="masthead">
+          <h1><a href="#top"><svg viewBox="0 0 40 40" class="aperture" aria-hidden="true"><path transform="rotate(0 20 20)" d="M20 1A19 19 0 0 1 32.5 5.7L18 12.4 10.5 9Z"/><path transform="rotate(45 20 20)" d="M20 1A19 19 0 0 1 32.5 5.7L18 12.4 10.5 9Z"/><path transform="rotate(90 20 20)" d="M20 1A19 19 0 0 1 32.5 5.7L18 12.4 10.5 9Z"/><path transform="rotate(135 20 20)" d="M20 1A19 19 0 0 1 32.5 5.7L18 12.4 10.5 9Z"/><path transform="rotate(180 20 20)" d="M20 1A19 19 0 0 1 32.5 5.7L18 12.4 10.5 9Z"/><path transform="rotate(225 20 20)" d="M20 1A19 19 0 0 1 32.5 5.7L18 12.4 10.5 9Z"/><path transform="rotate(270 20 20)" d="M20 1A19 19 0 0 1 32.5 5.7L18 12.4 10.5 9Z"/><path transform="rotate(315 20 20)" d="M20 1A19 19 0 0 1 32.5 5.7L18 12.4 10.5 9Z"/></svg>Sriakshay Vaitla</a></h1>
+          <nav aria-label="Main">
       <a href="#work">Work</a>
       <a href="#about">About</a>
       <a href="assets/Sriakshay-Vaitla-Resume.pdf" target="_blank" rel="noopener">Résumé <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a>
       <a href="photography/">Photography <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a>
     </nav>
-    <div class="header-actions">
-      <button class="theme-button" data-theme-toggle aria-label="Switch to dark theme">
-        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.5A9.2 9.2 0 019.5 3.2a9.2 9.2 0 1011.3 11.3Z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span hidden>Dark theme</span>
-      </button>
-      <a class="button outline" href="#contact">Get in touch <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a>
-    </div>
-  </header>
-  <main class="container">
-    <section class="hero" aria-labelledby="name">
+          <a class="contact-link" href="#contact">Get in touch <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a>
+        </header>
+        <svg class="wire" aria-hidden="true" viewBox="0 0 1000 100" preserveAspectRatio="none">
+          <path d="M-5,0 Q500,202 1005,0" stroke="#180302" stroke-width="5" fill="none" vector-effect="non-scaling-stroke"/>
+          <path d="M-5,0 Q500,202 1005,0" stroke="#976146" stroke-width="1" fill="none" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <div class="rail">
+          <a class="print" href="#photomosaic" data-index="0" aria-label="View PhotoMosaic">
+            <span class="paper">
+              <span class="emulsion">
+                <img src="photography/images/bf04ead2d4d7.webp" alt="The Taj Mahal beneath dark clouds" fetchpriority="high">
+                <canvas aria-hidden="true"></canvas>
+              </span>
+              <span class="stamp" aria-hidden="true">01 &nbsp; / &nbsp; PhotoMosaic<i></i></span>
+            </span>
+            <svg class="clip" aria-hidden="true"><use href="#clamp"/></svg>
+          </a>
+          <a class="print" href="#motionstudio" data-index="1" aria-label="View MotionStudio">
+            <span class="paper">
+              <span class="emulsion">
+                <img src="photography/images/4c6225ecde88.webp" alt="Volleyball players reaching over the net" decoding="async">
+                <canvas aria-hidden="true"></canvas>
+              </span>
+              <span class="stamp" aria-hidden="true">02 &nbsp; / &nbsp; MotionStudio<i></i></span>
+            </span>
+            <svg class="clip" aria-hidden="true"><use href="#clamp"/></svg>
+          </a>
+          <a class="print" href="#collections" data-index="2" aria-label="View Smart Collection Manager">
+            <span class="paper">
+              <span class="emulsion">
+                <img src="photography/images/d40bcd38d305.webp" alt="The white petals of the Lotus Temple against a teal sky" decoding="async">
+                <canvas aria-hidden="true"></canvas>
+              </span>
+              <span class="stamp" aria-hidden="true">03 &nbsp; / &nbsp; Smart Collection Manager<i></i></span>
+            </span>
+            <svg class="clip" aria-hidden="true"><use href="#clamp"/></svg>
+          </a>
+        </div>
+        <div class="caption" aria-live="polite" aria-atomic="true">
+          <h2><a href="#photomosaic">PhotoMosaic</a></h2>
+          <a class="open" href="#photomosaic">View project <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a>
+        </div>
+        <div class="transport">
+          <span class="counter"><span>01</span> / 03</span>
+          <button class="advance"><span>Scroll to the gallery</span> <svg aria-hidden="true" class="icon down"><use href="#right"/></svg></button>
+          <div class="steps">
+            <button data-step="-1" aria-label="Previous print"><svg aria-hidden="true" class="icon left"><use href="#right"/></svg></button>
+            <button data-step="1" aria-label="Next print"><svg aria-hidden="true" class="icon"><use href="#right"/></svg></button>
+          </div>
+        </div>
+        <span class="loupe" aria-hidden="true"></span>
+      </div>
+    </section>
+    <section id="work" class="container section" aria-labelledby="work-title">
       <div class="intro">
-        <p class="role"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0v24M0 12h24M3.5 3.5l17 17m0-17-17 17"/></svg>Software Developer</p>
-        <h1 id="name" aria-label="Sriakshay Vaitla"><span class="name-line" aria-hidden="true">Sriakshay</span> <span class="name-line" aria-hidden="true">Vaitla<span class="period">.</span></span></h1>
-        <p class="lead">I build software for creative work.<br>Studying CS + Data Science at Rutgers University.</p>
-        <div class="intro-links">
-          <a href="#work" class="button filled">View work <svg class="icon down"><use href="#right"/></svg></a>
+        <div>
+          <p class="purpose">I build software for creative work.</p>
+          <p>Studying CS + Data Science at Rutgers University.</p>
+        </div>
+        <div class="connect">
           <a href="https://github.com/NitroBlitzCoder" class="social" aria-label="GitHub" title="GitHub"><svg aria-hidden="true" class="icon"><use href="#github"/></svg></a>
           <a href="https://www.linkedin.com/in/sriakshay-vaitla-052825340/" class="social" aria-label="LinkedIn" title="LinkedIn"><svg aria-hidden="true" class="icon"><use href="#linkedin"/></svg></a>
+          <button class="theme-button" data-theme-toggle aria-label="Switch to dark theme">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.5A9.2 9.2 0 019.5 3.2a9.2 9.2 0 1011.3 11.3Z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span hidden>Dark theme</span>
+      </button>
         </div>
       </div>
-      <figure class="sculpture" aria-label="Interactive generative sculptures">
-        <div class="model">
-          <img src="assets/trefoil.webp" alt="A folded red ribbon sculpture in a trefoil knot" fetchpriority="high">
-          <canvas tabindex="0" aria-label="Trefoil sculpture. Use arrow keys to rotate."></canvas>
-        </div>
-        <figcaption>
-          <span class="hint"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 11.5C2.7 12.8 3 14 4 15c1.8 2 3.3 2 4.5 2.4m8-.3c5.4-1.3 6-4.6 2.6-6.2M6.9 15.2l2 2.4-2.7 1.8M8 12V8a1.45 1.45 0 0 1 2.9 0v2.8-6a1.45 1.45 0 0 1 2.9 0v6-2.6a1.4 1.4 0 1 1 2.8 0v4.1"/></svg>Drag to rotate</span>
-          <div class="form-controls">
-            <button data-step="-1" aria-label="Previous sculpture"><svg class="icon left"><use href="#right"/></svg></button>
-            <output aria-label="Sculpture">01 / 03</output>
-            <button data-step="1" aria-label="Next sculpture"><svg aria-hidden="true" class="icon"><use href="#right"/></svg></button>
-          </div>
-        </figcaption>
-      </figure>
-    </section>
-    <section id="work" class="section" aria-labelledby="work-title">
       <div class="section-head">
         <h2 id="work-title">Selected work</h2>
         <div class="layout" role="group" aria-label="Project layout">
-          <button aria-label="Grid view" title="Grid view" aria-pressed="true" data-layout="grid"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1"/></svg></button>
-          <button aria-label="List view" title="List view" aria-pressed="false" data-layout="list"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+          <button aria-label="Grid view" title="Grid view" aria-pressed="false" data-layout="grid"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="none"><rect x="3" y="3" width="7.5" height="7.5" rx="1"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1"/></svg></button>
+          <button aria-label="List view" title="List view" aria-pressed="true" data-layout="list"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
         </div>
       </div>
-      <div class="projects">
+      <div class="projects list">
+        <article>
+          <a class="cover mosaic" href="#photomosaic" aria-label="Explore PhotoMosaic">
+            <img loading="lazy" src="photography/thumbs/bf04ead2d4d7.webp" alt="The Taj Mahal beneath dark clouds">
+            <span>01</span>
+          </a>
+          <div class="project-copy">
+            <h3><a href="#photomosaic">PhotoMosaic <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a></h3>
+            <p>Rebuild an image from a collection of smaller photographs.</p>
+            <div class="meta">Python · OpenCV · NumPy</div>
+          </div>
+          <a class="source" href="https://github.com/NitroBlitzCoder/PhotoMosaic"><svg aria-hidden="true" class="icon"><use href="#github"/></svg>Source code</a>
+        </article>
         <article>
           <a class="cover gesture" href="#motionstudio" aria-label="Explore MotionStudio">
-            <canvas aria-hidden="true"></canvas>
-            <noscript><img src="assets/motionstudio.webp" alt="MotionStudio workspace"></noscript>
+            <img loading="lazy" src="photography/thumbs/4c6225ecde88.webp" alt="Volleyball players reaching over the net">
+            <span>02</span>
           </a>
           <div class="project-copy">
             <h3><a href="#motionstudio">MotionStudio <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a></h3>
@@ -108,20 +162,9 @@
           </div>
         </article>
         <article>
-          <a class="cover mosaic" href="#photomosaic" aria-label="Explore PhotoMosaic">
-            <img src="assets/original.jpg" alt="A rider and a horse in a red landscape">
-            <img class="tiles" src="assets/mosaic.webp" alt="The scene reconstructed from tiny photographs" loading="lazy">
-          </a>
-          <div class="project-copy">
-            <h3><a href="#photomosaic">PhotoMosaic <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a></h3>
-            <p>Rebuild an image from a collection of smaller photographs.</p>
-            <div class="meta">Python · OpenCV · NumPy</div>
-          </div>
-          <a class="source" href="https://github.com/NitroBlitzCoder/PhotoMosaic"><svg aria-hidden="true" class="icon"><use href="#github"/></svg>Source code</a>
-        </article>
-        <article>
           <a class="cover collection" href="#collections" aria-label="Explore Smart Collection Manager">
-            <img src="assets/collection-study.webp" alt="A Blender study of a sphere, cylinder, cube and ring">
+            <img loading="lazy" src="photography/thumbs/d40bcd38d305.webp" alt="The white petals of the Lotus Temple against a teal sky">
+            <span>03</span>
           </a>
           <div class="project-copy">
             <h3><a href="#collections">Smart Collection Manager <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a></h3>
@@ -132,7 +175,7 @@
         </article>
       </div>
     </section>
-    <section class="section about" id="about" aria-labelledby="about-title">
+    <section class="container section about" id="about" aria-labelledby="about-title">
       <div class="bio">
         <h2 id="about-title">About me</h2>
         <p>I’m studying Computer Science and Data Science at Rutgers University–New Brunswick. I like building tools that give people more control over how they draw, edit photos, and work in 3D.</p>
@@ -205,56 +248,37 @@
     </div>
   </footer>
 
-  <dialog id="motionstudio" aria-labelledby="motion-title">
-    <div class="case">
-      <header>
-        <p class="eyebrow">React · TypeScript · MediaPipe</p>
-        <noscript><a class="source" href="#work">Back to work</a></noscript>
-        <button class="circle" aria-label="Close project" autofocus><svg aria-hidden="true" class="icon"><use href="#close"/></svg></button>
-      </header>
-      <div class="case-body">
-        <h2 id="motion-title">MotionStudio</h2>
-        <p class="description">Pick up a brush, draw a line, or edit a photo with your hands.</p>
-        <div class="result">
-          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2v2c0 3 2 5 5 5m11-7h4v2c0 3-2 5-5 5m-5 3v6m-4 0h8"/></svg>
-          <span>2nd place, Solo Hack division · HackRU Fall 2026</span>
-          <a class="source" href="https://motionstudio-atelier.vercel.app/" target="_blank" rel="noopener">Live demo <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a>
-        </div>
-        <a class="screenshot" href="assets/motionstudio.png" target="_blank" rel="noopener" aria-label="Open full-resolution MotionStudio screenshot in a new tab">
-          <img src="assets/motionstudio.webp" alt="Drawing tools, an editable canvas, and project controls in MotionStudio">
-          <span><svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></span>
-        </a>
-        <div class="notes">
-          <div>
-            <h3>From a pinch to a stroke</h3>
-            <p>I built MotionStudio independently for HackRU. I calibrated pinch thresholds to distinguish picking up a tool from moving past it, then smoothed the cursor positions for both hands.</p>
-          </div>
-          <div>
-            <h3>Keeping drawings editable</h3>
-            <p>You can undo and redo changes, save and reopen JSON projects, or export a PNG. Gemini turns sketches into editable diagram previews. ElevenLabs transcription supports a limited set of voice commands.</p>
-          </div>
-        </div>
-        <div class="case-links">
-          <a class="button filled" href="https://github.com/NitroBlitzCoder/MotionStudio">View on GitHub <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a>
-          <a href="#photomosaic">Next project <svg aria-hidden="true" class="icon"><use href="#right"/></svg></a>
-        </div>
-      </div>
-    </div>
-  </dialog>
   <dialog id="photomosaic" aria-labelledby="mosaic-title">
     <div class="case">
-      <header>
-        <p class="eyebrow">Python · OpenCV · NumPy</p>
-        <noscript><a class="source" href="#work">Back to work</a></noscript>
-        <button class="circle" aria-label="Close project" autofocus><svg aria-hidden="true" class="icon"><use href="#close"/></svg></button>
+      <header class="case-head">
+        <button class="close" autofocus><svg aria-hidden="true" class="icon left"><use href="#right"/></svg> Back to exhibition</button>
+        <noscript><a href="#work">Back to work</a></noscript>
+        <a href="#motionstudio">Next project <svg aria-hidden="true" class="icon"><use href="#right"/></svg></a>
       </header>
-      <div class="case-body">
-        <h2 id="mosaic-title">PhotoMosaic</h2>
-        <p class="description">One image, rebuilt from smaller photographs. <span class="compare-help">Move the divider to compare them.</span></p>
+      <div class="case-hero">
+        <div class="case-info">
+          <h2 id="mosaic-title">PhotoMosaic</h2>
+          <p class="description">One image, rebuilt from smaller photographs.</p>
+          <p class="tech">Python · OpenCV · NumPy</p>
+
+          <div class="actions"><a class="button filled" href="https://github.com/NitroBlitzCoder/PhotoMosaic">View on GitHub <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a><a href="#photomosaic-details" class="read">Project details <svg aria-hidden="true" class="icon down"><use href="#right"/></svg></a></div>
+        </div>
+        <div class="art">
+          <figure class="study study-tiles">
+                <img src="photography/images/bf04ead2d4d7.webp" alt="The Taj Mahal beneath dark clouds">
+                <img class="reconstruction" loading="lazy" src="assets/taj-mosaic.webp" alt="A mosaic study of this photograph made from the archive">
+                <span class="split-line"></span>
+                <input type="range" min="0" max="100" value="36" aria-label="Compare the Taj Mahal with the photo mosaic">
+              </figure>
+          <div class="study-caption"><span>Study 01</span>Slide to compare</div>
+        </div>
+      </div>
+      <div class="case-body" id="photomosaic-details" tabindex="-1">
+        <h3>Original and mosaic</h3>
         <div class="compare">
           <div class="layers">
-            <img src="assets/original.jpg" alt="Original landscape with a traveler and a horse">
-            <div class="mosaic-layer"><img src="assets/mosaic.webp" alt="PhotoMosaic reconstruction of the same landscape"></div>
+            <img loading="lazy" src="assets/original.jpg" alt="Original landscape with a traveler and a horse">
+            <div class="mosaic-layer"><img loading="lazy" src="assets/mosaic.webp" alt="PhotoMosaic reconstruction of the same landscape"></div>
           </div>
           <span class="before-label">Original</span><span class="after-label">Mosaic</span>
           <span class="divider" aria-hidden="true"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="m8 8-4 4 4 4m8-8 4 4-4 4"/></svg></span>
@@ -279,23 +303,90 @@
         </div>
         <div class="case-links">
           <a class="button filled" href="https://github.com/NitroBlitzCoder/PhotoMosaic">View on GitHub <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a>
+          <a href="#motionstudio">Next project <svg aria-hidden="true" class="icon"><use href="#right"/></svg></a>
+        </div>
+      </div>
+      <div class="portal" aria-hidden="true"><img src="photography/images/bf04ead2d4d7.webp" alt=""></div>
+    </div>
+  </dialog>
+  <dialog id="motionstudio" aria-labelledby="motion-title">
+    <div class="case">
+      <header class="case-head">
+        <button class="close" autofocus><svg aria-hidden="true" class="icon left"><use href="#right"/></svg> Back to exhibition</button>
+        <noscript><a href="#work">Back to work</a></noscript>
+        <a href="#collections">Next project <svg aria-hidden="true" class="icon"><use href="#right"/></svg></a>
+      </header>
+      <div class="case-hero">
+        <div class="case-info">
+          <h2 id="motion-title">MotionStudio</h2>
+          <p class="description">Pick up a brush, draw a line, or edit a photo with your hands.</p>
+          <p class="tech">React · TypeScript · MediaPipe</p>
+          <div class="result">
+          <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M6 3h12v6a6 6 0 0 1-12 0zM6 5H2v2c0 3 2 5 5 5m11-7h4v2c0 3-2 5-5 5m-5 3v6m-4 0h8"/></svg>
+          <span>2nd place, Solo Hack division · HackRU Fall 2026</span>
+          <a class="source" href="https://motionstudio-atelier.vercel.app/" target="_blank" rel="noopener">Live demo <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a>
+        </div>
+          <div class="actions"><a class="button filled" href="https://github.com/NitroBlitzCoder/MotionStudio">View on GitHub <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a><a href="#motionstudio-details" class="read">Project details <svg aria-hidden="true" class="icon down"><use href="#right"/></svg></a></div>
+        </div>
+        <div class="art">
+          <figure class="study study-hands">
+                <img src="photography/images/4c6225ecde88.webp" alt="Volleyball players reaching over the net">
+                <canvas aria-hidden="true"></canvas>
+              </figure>
+          <div class="study-caption"><span>Study 02</span><button class="play-stroke">Replay drawing</button></div>
+        </div>
+      </div>
+      <div class="case-body" id="motionstudio-details" tabindex="-1">
+        <h3>MotionStudio</h3>
+        <a class="screenshot" href="assets/motionstudio.png" target="_blank" rel="noopener" aria-label="Open full-resolution MotionStudio screenshot in a new tab">
+          <img loading="lazy" src="assets/motionstudio.webp" alt="Drawing tools, an editable canvas, and project controls in MotionStudio">
+          <span><svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></span>
+        </a>
+        <div class="notes">
+          <div>
+            <h3>From a pinch to a stroke</h3>
+            <p>I built MotionStudio independently for HackRU. I calibrated pinch thresholds to distinguish picking up a tool from moving past it, then smoothed the cursor positions for both hands.</p>
+          </div>
+          <div>
+            <h3>Keeping drawings editable</h3>
+            <p>You can undo and redo changes, save and reopen JSON projects, or export a PNG. Gemini turns sketches into editable diagram previews. ElevenLabs transcription supports a limited set of voice commands.</p>
+          </div>
+        </div>
+        <div class="case-links">
+          <a class="button filled" href="https://github.com/NitroBlitzCoder/MotionStudio">View on GitHub <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a>
           <a href="#collections">Next project <svg aria-hidden="true" class="icon"><use href="#right"/></svg></a>
         </div>
       </div>
+      <div class="portal" aria-hidden="true"><img src="photography/images/4c6225ecde88.webp" alt=""></div>
     </div>
   </dialog>
   <dialog id="collections" aria-labelledby="collection-title">
     <div class="case">
-      <header>
-        <p class="eyebrow">Python · Blender API</p>
-        <noscript><a class="source" href="#work">Back to work</a></noscript>
-        <button class="circle" aria-label="Close project" autofocus><svg aria-hidden="true" class="icon"><use href="#close"/></svg></button>
+      <header class="case-head">
+        <button class="close" autofocus><svg aria-hidden="true" class="icon left"><use href="#right"/></svg> Back to exhibition</button>
+        <noscript><a href="#work">Back to work</a></noscript>
+        <a href="#photomosaic">Next project <svg aria-hidden="true" class="icon"><use href="#right"/></svg></a>
       </header>
-      <div class="case-body">
-        <h2 id="collection-title">Smart Collection Manager</h2>
-        <p class="description">A Blender add-on for sorting objects, renaming them in batches, and checking scene statistics.</p>
+      <div class="case-hero">
+        <div class="case-info">
+          <h2 id="collection-title">Smart Collection Manager</h2>
+          <p class="description">A Blender add-on for sorting objects, renaming them in batches, and checking scene statistics.</p>
+          <p class="tech">Python · Blender API</p>
+
+          <div class="actions"><a class="button filled" href="https://github.com/NitroBlitzCoder/Smart-Collection-Manager">View on GitHub <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a><a href="#collections-details" class="read">Project details <svg aria-hidden="true" class="icon down"><use href="#right"/></svg></a></div>
+        </div>
+        <div class="art">
+          <figure class="study study-temple">
+                <img src="photography/images/d40bcd38d305.webp" alt="The white petals of the Lotus Temple against a teal sky">
+                <canvas tabindex="0" aria-label="Wireframe study of the Lotus Temple. Drag or use the arrow keys to rotate."></canvas>
+              </figure>
+          <div class="study-caption"><span>Study 03</span><button class="explode" aria-pressed="true" hidden>Exploded view</button></div>
+        </div>
+      </div>
+      <div class="case-body" id="collections-details" tabindex="-1">
+        <h3>Smart Collection Manager</h3>
         <a class="screenshot" href="assets/collections.png" target="_blank" rel="noopener" aria-label="Open full-resolution Blender screenshot in a new tab">
-          <img src="assets/collections.webp" alt="Smart Collection Manager controls in the Blender sidebar beside a 3D scene">
+          <img loading="lazy" src="assets/collections.webp" alt="Smart Collection Manager controls in the Blender sidebar beside a 3D scene">
           <span><svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></span>
         </a>
         <div class="notes">
@@ -310,9 +401,10 @@
         </div>
         <div class="case-links">
           <a class="button filled" href="https://github.com/NitroBlitzCoder/Smart-Collection-Manager">View on GitHub <svg aria-hidden="true" class="icon"><use href="#diagonal"/></svg></a>
-          <a href="#motionstudio">Next project <svg aria-hidden="true" class="icon"><use href="#right"/></svg></a>
+          <a href="#photomosaic">Next project <svg aria-hidden="true" class="icon"><use href="#right"/></svg></a>
         </div>
       </div>
+      <div class="portal" aria-hidden="true"><img src="photography/images/d40bcd38d305.webp" alt=""></div>
     </div>
   </dialog>
 </body>

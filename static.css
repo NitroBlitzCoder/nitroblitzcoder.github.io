@@ -1,10 +1,8 @@
-/* Project links remain usable without scripts. */
-.theme-button, .layout, .email button, .form-controls, .case header button,
-.zoom-controls, .compare input, .compare .divider, .compare-help, .gesture canvas {display:none}
-dialog:target {
-  display:block;
-  position:static;
-  max-height:none;
-  margin:4rem auto;
-  border:1px solid var(--line);
-}
+/* All project pages remain addressable without script. */
+.read,.theme-button,.layout,.email button,.case-head button,.advance,.steps,.study-caption,.zoom-controls,.compare input,.compare .divider,.loupe,.study canvas{display:none}
+.runway{height:100svh}
+.print:not(:first-child){display:none}
+.caption{top:73%}
+dialog:target{display:block;position:relative;height:auto;overflow:visible}
+.case-head{position:relative}
+.study-tiles input,.split-line,.reconstruction{display:none}

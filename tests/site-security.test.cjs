@@ -4,7 +4,7 @@ const {readFileSync,openSync,readSync,closeSync,readdirSync}=require('node:fs');
 const {resolve,join}=require('node:path');
 const {createHash}=require('node:crypto');
 const root=resolve(__dirname,'..');
-for(const route of ['index.html','photography/index.html']) test(`${route}: resource policy protects both static entry points`,()=>{
+for(const route of ['index.html','photography/index.html']) test(`${route}: resource policy protects the static entry point`,()=>{
  const html=readFileSync(join(root,route),'utf8');
  const meta=html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]+)"/i);
  assert.ok(meta,'security policy is required');

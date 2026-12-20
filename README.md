@@ -4,17 +4,17 @@ Static GitHub Pages portfolio. No package installation, build process, backend, 
 
 ## Portfolio
 
-The homepage presents three software projects, education, experience and contact details. It uses locally hosted Instrument Sans and Three.js. Serve the repository root with `python3 -m http.server 8000 --bind 127.0.0.1` and visit [the local preview](http://127.0.0.1:8000/). Deploy the repository root with GitHub Pages.
+Serve the repository root with `python3 -m http.server 8000 --bind 127.0.0.1` and visit [the local preview](http://127.0.0.1:8000/). GitHub Pages serves the same files directly.
 
-- `index.html` contains all project descriptions and profile links. Project URLs end in `#motionstudio`, `#photomosaic` and `#collections`.
-- `portfolio.css` and `portfolio.js` control the layout, contact controls and project dialogs. `static.css` keeps the case studies readable when scripting is disabled.
-- `sculpture.js` renders the interactive forms. The trefoil image is the fallback for browsers without WebGL. `gesture-study.js` draws the MotionStudio cover.
+- `index.html` holds the exhibition, the work index, all three project descriptions and the profile. The public project links end in `#photomosaic`, `#motionstudio` and `#collections`. The Work link skips straight to the index.
+- `room.js` develops the photographs and positions the same prints on the line and the gallery walls. Use the arrow keys, buttons or a horizontal swipe to change prints. Scrolling changes the room and preserves the selected photograph.
+- `portfolio.js` manages project links, browser history, print and gallery transitions, the work index, image comparison and email copying. `portfolio.css` styles both rooms and the project pages. `static.css` exposes the projects without JavaScript.
+- `studies.js` runs the Taj Mahal comparison and the volleyball gesture illustration. `temple.js` draws the separate layers of the Lotus Temple on demand. These interactive interpretations accompany the original project screenshots, source links and demo.
+- Keep a print's archive image, work thumbnail and opening transition in sync when changing a cover. The social preview is `assets/exhibition.jpg`.
+- `theme-init.js` and `theme.js` share a theme preference across the work index, profile and photographic archive. The two rooms keep their own lighting and each project opens on cream paper.
 - Edit [the LaTeX résumé](_source/resume.tex) in Overleaf or run `tectonic _source/resume.tex`. Save the result as `assets/Sriakshay-Vaitla-Resume.pdf` and verify it fits one page. The layout follows [Jake's Resume](https://www.overleaf.com/latex/templates/jakes-resume/syzfjbzwjncs). The license is included in the source.
-- The typography animations in `lettering.js` use the locally hosted GSAP and SplitText scripts. Reduced motion keeps the text static.
-- The social sharing image is `assets/portfolio-preview.jpg`. Update it when changing the headline or artwork.
-- Both pages share `palette.css`, `theme-init.js` and `theme.js`. The system setting applies until a visitor chooses a theme. Photography controls and typography are styled in `photography/archive-header.css`.
 
-Run `python3 tests/check_static_site.py` and `node --test tests/*.test.*` to check links, syntax, security policy and supporting modules. For browser checks, try the three direct project URLs, keyboard navigation, the mosaic slider and zoom, grid and list views, both gallery themes, and reduced motion.
+Run `python3 tests/check_static_site.py` and `node --test tests/*.test.*` to check links, syntax, resource policy, exhibition structure and supporting modules. In a browser, open a project in each room, switch projects, try Escape and browser Back, and check the direct links with reduced motion enabled. Test both comparison sliders, magnification, the drawing replay and temple controls.
 
 ## Earlier designs
 
